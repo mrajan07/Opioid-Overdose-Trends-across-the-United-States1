@@ -261,7 +261,7 @@ def plot_actual_vs_predicted(
     """
     Plot actual vs. predicted test-year death rates, one panel per model.
     """
-    fig, axes = plt.subplots(1, 2, figsize=(6, 3), sharex=True, sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(8, 4), sharex=True, sharey=True)
     panels = [(LR_B, "Linear regression", LR_COLOR),
               (RF_B, "Random forest", RF_COLOR)]
     top = 0
@@ -294,7 +294,7 @@ def plot_yearly_average(
     path: str = "rq3_plot2_yearly_average.png",
 ) -> None:
     """Plot average death rate by year: actual vs. each model's predictions."""
-    fig, ax = plt.subplots(figsize=(4, 2))
+    fig, ax = plt.subplots(figsize=(6, 4))
     actual = df.groupby(YEAR)[DEATH].mean()
     ax.plot(actual.index, actual.values, color="black", marker="o",
             label="Actual")
@@ -336,7 +336,7 @@ def plot_model_comparison(
                RF_COLOR)]
     persistence = results[results.model == "Persistence"].MAE.iloc[0]
 
-    fig, ax = plt.subplots(figsize=(5, 3.5))
+    fig, ax = plt.subplots(figsize=(6.5, 4))
     w = 0.36
     for i, (label, spec, color) in enumerate(groups):
         if spec is None:
