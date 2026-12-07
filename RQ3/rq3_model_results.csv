@@ -1,8 +1,0 @@
-model,features,target,n_train,n_test,best_params,MAE,MSE,RMSE,R2
-Persistence,prev death (copied),-,0,153,,4.569281045751634,44.1092156862745,6.6414769205557365,0.7318678883692427
-Linear Regression,A: prev death only,level,153,153,,8.512009250917123,110.83190909411144,10.527673489148086,0.3262724498926086
-Random Forest,A: prev death only,level,153,153,"{'max_depth': 3, 'min_samples_leaf': 5, 'n_estimators': 200}",8.413552321136144,106.31662128138196,10.310995164453427,0.35372008497319596
-Random Forest,A: prev death only,change,153,153,"{'max_depth': 2, 'min_samples_leaf': 20, 'n_estimators': 200}",8.290625549264545,102.610508161793,10.129684504553586,0.37624889037671294
-Linear Regression,B: prev death + naloxone,level,153,153,,9.06641208821304,121.93848821500758,11.04257615844272,0.2587575220856597
-Random Forest,B: prev death + naloxone,level,153,153,"{'max_depth': 5, 'min_samples_leaf': 5, 'n_estimators': 200}",8.749081096223911,112.57156461327172,10.609974769681203,0.31569739203666736
-Random Forest,B: prev death + naloxone,change,153,153,"{'max_depth': 2, 'min_samples_leaf': 20, 'n_estimators': 200}",8.717798028363728,109.57084655889433,10.467609400378596,0.33393822574478316
