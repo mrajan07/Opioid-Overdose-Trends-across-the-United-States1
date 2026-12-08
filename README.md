@@ -36,14 +36,16 @@ Files:
 2. rq1_analysis.py
 3. test_rq1 - analysis
 4. test_rq1 - analysis
-5. rq2_eda -
-6. rq2_ analysis
-7. test_rq2
-8. test_rq2
-9. rq3_eda - RQ3 data cleaning and merging, adds the previous-year death rate, makes the RQ3 EDA figures, and writes rq3_merged_data_file.csv.
-10. rq3_analysis - persistence baseline, linear regression, and random forest on two feature sets, with a chronological split (train 2019-2021, test 2022-2024). Writes the results tables and figures.
-11. test_rq2_eda - Checks the real merged RQ3 dataset (306 rows, no missing values, no negative numbers).
-12. test_rq3_analysis - Tests the RQ3 ML functions on made-up data with known answers.
+   
+6. rq2_eda.py - Cleans and combines the three CDC datasets, then saves the merged data as rq2_combined.csv.
+7. rq2_analysis.py - Groups states by opioid dispensing rates and analyzes the relationship between naloxone dispensing and overdose mortality.
+8. test_rq2_eda.py - Tests the data cleaning and merging functions in rq2_eda.py using sample DataFrames.
+9. test_rq2_analysis.py - Tests the grouping and summary functions in rq2_analysis.py using sample data with known values.
+    
+11. rq3_eda - RQ3 data cleaning and merging, adds the previous-year death rate, makes the RQ3 EDA figures, and writes rq3_merged_data_file.csv.
+12. rq3_analysis - persistence baseline, linear regression, and random forest on two feature sets, with a chronological split (train 2019-2021, test 2022-2024). Writes the results tables and figures.
+13. test_rq2_eda - Checks the real merged RQ3 dataset (306 rows, no missing values, no negative numbers).
+14. test_rq3_analysis - Tests the RQ3 ML functions on made-up data with known answers.
 
 How to reproduce the results:
 1. Install the requirements and download the data
