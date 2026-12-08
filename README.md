@@ -48,13 +48,16 @@ Files:
 How to reproduce the results:
 1. Install the requirements and download the data
 2. Run the scripts in this order:
+   
    a) rq1_eda.py
+
    b) rq1_analysis.py
+
    c) rq2_eda.py
    d) rq2_analysis.py
    e) rq3_eda.py
    f) rq3_analysis.py
-3. Run the tests:
+4. Run the tests:
    a) test_rq1_eda.py
    b) test_rq1_analysis.py
    c) test_rq2_eda.py
