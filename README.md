@@ -23,13 +23,13 @@ Download the three CDC datasets and save them in the repository root using the f
 
 1) Dataset: Drug Overdose Mortality by State
    Link:
-   Save As:
+   Save As: Drug Overdose Mortality by State.csv
 2) Opioid dispensing rates by state
-   Link:
-   Save As:
+   Link: 
+   Save As: State Opioid Dispensing Rates.csv
 3) Naloxone dispensing rates by state
    Link:
-   Save As:
+   Save As: State Naloxone Dispensing Rates.csv
 
 Files:
 1. rq1_eda.py -
