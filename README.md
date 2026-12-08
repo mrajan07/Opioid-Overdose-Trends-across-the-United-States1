@@ -54,18 +54,30 @@ How to reproduce the results:
    b) rq1_analysis.py
 
    c) rq2_eda.py
+   
    d) rq2_analysis.py
+   
    e) rq3_eda.py
+
    f) rq3_analysis.py
 4. Run the tests:
    a) test_rq1_eda.py
+   
    b) test_rq1_analysis.py
+   
    c) test_rq2_eda.py
+   
    d) test_rq2_analysis.py
+   
    e) test_rq3_eda.py
+   
    f) test_rq3_analysis.py
+
 Outputs:
 1. Running rq3_analysis.py creates:
+   
   a) rq3_model_results.csv: test-set MAE, MSE, RMSE, and R² for every model and feature set.
+
   b) rq3_permutation_importance.csv: feature importance for the best random forest that uses naloxone.
+
   c) rq3_plot3_yearly_average.png and rq3_plot4_model_comparison.png
