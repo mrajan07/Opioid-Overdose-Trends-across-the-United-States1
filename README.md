@@ -76,7 +76,18 @@ How to reproduce the results:
    f) test_rq3_analysis.py
 
 Outputs:
-1. Running rq3_analysis.py creates:
+
+1. Running rq2_eda.py creates:
+
+   a) rq2_combined.csv: Cleaned and merged dataset containing opioid dispensing, naloxone dispensing, and drug overdose mortality rates for 2019–2024 across 51 locations.
+
+2. Running rq2_analysis.py displays:
+
+   a) The median opioid dispensing rate used to divide locations into higher and lower groups.
+
+   b) A group summary comparing the average opioid dispensing rate, average naloxone dispensing rate, average drug overdose death rate, and correlation for each group.
+   
+3. Running rq3_analysis.py creates:
    
   a) rq3_model_results.csv: test-set MAE, MSE, RMSE, and R² for every model and feature set.
 
