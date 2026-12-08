@@ -32,10 +32,10 @@ Download the three CDC datasets and save them in the repository root using the f
    Save As: State Naloxone Dispensing Rates.csv
 
 Files:
-1. rq1_eda.py -
-2. rq1_analysis.py
-3. test_rq1 - analysis
-4. test_rq1 - analysis
+1. rq1_eda.py - Loads, cleans, and merges the opioid dispensing and drug overdose mortality datasets. Calculates summary statistics and Pearson correlation, generates exploratory visualizations, and saves the merged dataset as rq1_merged_data_file.csv.
+2. rq1_analysis.py - Analyzes the relationship between opioid dispensing and overdose mortality by comparing mortality across dispensing categories, calculating state and yearly averages, and generating visualizations.
+3. test_rq1 - analysis - Tests the data cleaning and merging functions in rq1_eda.py using sample DataFrames with known expected values, including matching state-year observations and handling whitespace in location names.
+4. test_rq1 - analysis - Tests the functions in rq1_analysis.py that calculate mortality averages by dispensing category, yearly averages, state averages, and dispensing category ordering using sample data with known values.
    
 6. rq2_eda.py - Cleans and combines the three CDC datasets, then saves the merged data as rq2_combined.csv.
 7. rq2_analysis.py - Groups states by opioid dispensing rates and analyzes the relationship between naloxone dispensing and overdose mortality.
@@ -76,6 +76,22 @@ How to reproduce the results:
    f) test_rq3_analysis.py
 
 Outputs:
+
+1. Running rq1_eda.py creates:
+
+a) rq1_merged_data_file.csv - Merged opioid dispensing and drug overdose mortality dataset containing 306 state-year observations from 2019 to 2024.
+
+b) dispensing_vs_mortality.png - Scatter plot comparing opioid dispensing rates and drug overdose mortality rates.
+
+c) yearly_trends.png - Line plots showing changes in average opioid dispensing and drug overdose mortality rates from 2019 to 2024.
+
+2. Running rq1_analysis.py creates:
+
+a) mortality_by_dispensing_category.png - Bar chart comparing average drug overdose mortality rates across four opioid dispensing categories.
+
+b) mortality_distribution.png - Box plot comparing the distribution of drug overdose mortality rates across opioid dispensing categories.
+
+c) state_average_relationship.png - Scatter plot comparing average opioid dispensing and drug overdose mortality rates for all 50 across the 6 year period.
 
 1. Running rq2_eda.py creates:
 
